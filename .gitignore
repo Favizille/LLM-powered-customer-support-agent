@@ -1,0 +1,14 @@
+# Created by venv; see https://docs.python.org/3/library/venv.htmls
+
+# Virtual environment
+venv/
+
+# Secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Test cache
+.pytest_cache/
